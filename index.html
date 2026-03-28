@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SanMar Color Customizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Catalog Thumbnails -->
+  <div id="catalog-view">
+    <header>
+      <h1>SanMar Spring 2026</h1>
+      <p class="subtitle">Click a catalog to customize colors</p>
+    </header>
+    <div id="catalog-grid" class="catalog-grid"></div>
+  </div>
+
+  <!-- Full Catalog View with Color Picker -->
+  <div id="detail-view" class="hidden">
+    <div class="detail-header">
+      <button id="back-btn">&larr; Back</button>
+      <h2 id="catalog-title"></h2>
+    </div>
+    <div class="detail-body">
+      <div class="color-bar">
+        <div class="picker-group">
+          <label>Primary Color:</label>
+          <input type="color" id="color-picker" value="#3366cc">
+          <div class="preset-colors" data-target="primary">
+            <div class="preset" data-color="#cc0000" style="background:#cc0000" title="Red"></div>
+            <div class="preset" data-color="#0033cc" style="background:#0033cc" title="Royal Blue"></div>
+            <div class="preset" data-color="#006633" style="background:#006633" title="Forest Green"></div>
+            <div class="preset" data-color="#ff6600" style="background:#ff6600" title="Orange"></div>
+            <div class="preset" data-color="#660099" style="background:#660099" title="Purple"></div>
+            <div class="preset" data-color="#cc0066" style="background:#cc0066" title="Pink"></div>
+            <div class="preset" data-color="#ffcc00" style="background:#ffcc00" title="Gold"></div>
+            <div class="preset" data-color="#006699" style="background:#006699" title="Teal"></div>
+            <div class="preset" data-color="#993300" style="background:#993300" title="Brown"></div>
+            <div class="preset" data-color="#ffffff" style="background:#ffffff; border:1px solid #ccc" title="White"></div>
+            <div class="preset" data-color="#111111" style="background:#111111" title="Black"></div>
+          </div>
+        </div>
+        <div class="picker-divider"></div>
+        <div class="picker-group">
+          <label>Secondary Color:</label>
+          <input type="color" id="color-picker-2" value="#808080">
+          <div class="preset-colors" data-target="secondary">
+            <div class="preset" data-color="#808080" style="background:#808080" title="Gray"></div>
+            <div class="preset" data-color="#cc0000" style="background:#cc0000" title="Red"></div>
+            <div class="preset" data-color="#0033cc" style="background:#0033cc" title="Royal Blue"></div>
+            <div class="preset" data-color="#006633" style="background:#006633" title="Forest Green"></div>
+            <div class="preset" data-color="#ff6600" style="background:#ff6600" title="Orange"></div>
+            <div class="preset" data-color="#660099" style="background:#660099" title="Purple"></div>
+            <div class="preset" data-color="#ffcc00" style="background:#ffcc00" title="Gold"></div>
+            <div class="preset" data-color="#ffffff" style="background:#ffffff; border:1px solid #ccc" title="White"></div>
+            <div class="preset" data-color="#111111" style="background:#111111" title="Black"></div>
+          </div>
+        </div>
+        <div class="picker-divider"></div>
+        <div class="dropdown-group">
+          <label>Mode:</label>
+          <select id="mode-select">
+            <option value="colorize">Colorize (Exact Color)</option>
+            <option value="hue-shift">Hue Shift (Natural)</option>
+            <option value="hybrid">Hybrid (Balanced)</option>
+          </select>
+        </div>
+        <div class="dropdown-group">
+          <label>Scope:</label>
+          <select id="scope-select">
+            <option value="all">Products + Background</option>
+            <option value="products">Products Only</option>
+          </select>
+        </div>
+        <button id="reset-btn">Reset</button>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="catalog-canvas"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

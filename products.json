@@ -1,0 +1,578 @@
+[
+  {
+    "file": "accessories/product_2.png",
+    "category": "Accessories",
+    "width": 306,
+    "height": 440,
+    "dominantHue": 50,
+    "hueRange": 30,
+    "satPixelPct": 69.4
+  },
+  {
+    "file": "accessories/product_3.png",
+    "category": "Accessories",
+    "width": 674,
+    "height": 1012,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 34.2
+  },
+  {
+    "file": "accessories/product_4.png",
+    "category": "Accessories",
+    "width": 498,
+    "height": 748,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 10.8
+  },
+  {
+    "file": "accessories/product_5.png",
+    "category": "Accessories",
+    "width": 424,
+    "height": 520,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 51.9
+  },
+  {
+    "file": "accessories/product_6.png",
+    "category": "Accessories",
+    "width": 674,
+    "height": 1012,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 38.8
+  },
+  {
+    "file": "accessories/product_7.png",
+    "category": "Accessories",
+    "width": 444,
+    "height": 666,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 26.1
+  },
+  {
+    "file": "accessories/product_8.png",
+    "category": "Accessories",
+    "width": 674,
+    "height": 642,
+    "dominantHue": 60,
+    "hueRange": 30,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "accessories/product_9.png",
+    "category": "Accessories",
+    "width": 464,
+    "height": 696,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 17.8
+  },
+  {
+    "file": "accessories/product_10.png",
+    "category": "Accessories",
+    "width": 418,
+    "height": 378,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 53.9
+  },
+  {
+    "file": "accessories/product_11.png",
+    "category": "Accessories",
+    "width": 456,
+    "height": 474,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 47.4
+  },
+  {
+    "file": "accessories/product_12.png",
+    "category": "Accessories",
+    "width": 674,
+    "height": 750,
+    "dominantHue": 10,
+    "hueRange": 30,
+    "satPixelPct": 11.3
+  },
+  {
+    "file": "accessories/product_13.png",
+    "category": "Accessories",
+    "width": 674,
+    "height": 496,
+    "dominantHue": 240,
+    "hueRange": 30,
+    "satPixelPct": 0.1
+  },
+  {
+    "file": "accessories/product_14.png",
+    "category": "Accessories",
+    "width": 562,
+    "height": 496,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 23.9
+  },
+  {
+    "file": "accessories/product_15.png",
+    "category": "Accessories",
+    "width": 362,
+    "height": 402,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 67.4
+  },
+  {
+    "file": "accessories/product_16.png",
+    "category": "Accessories",
+    "width": 596,
+    "height": 324,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 50.8
+  },
+  {
+    "file": "accessories/product_17.png",
+    "category": "Accessories",
+    "width": 388,
+    "height": 664,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 33.0
+  },
+  {
+    "file": "accessories/product_18.png",
+    "category": "Accessories",
+    "width": 598,
+    "height": 388,
+    "dominantHue": -1,
+    "hueRange": 0,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "accessories/product_19.png",
+    "category": "Accessories",
+    "width": 674,
+    "height": 470,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 10.4
+  },
+  {
+    "file": "accessories/product_20.png",
+    "category": "Accessories",
+    "width": 584,
+    "height": 704,
+    "dominantHue": -1,
+    "hueRange": 0,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "accessories/product_21.png",
+    "category": "Accessories",
+    "width": 674,
+    "height": 500,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 43.4
+  },
+  {
+    "file": "accessories/product_22.png",
+    "category": "Accessories",
+    "width": 816,
+    "height": 696,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 33.2
+  },
+  {
+    "file": "accessories/product_23.png",
+    "category": "Accessories",
+    "width": 552,
+    "height": 828,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 27.3
+  },
+  {
+    "file": "accessories/product_24.png",
+    "category": "Accessories",
+    "width": 534,
+    "height": 624,
+    "dominantHue": 160,
+    "hueRange": 30,
+    "satPixelPct": 0.2
+  },
+  {
+    "file": "accessories/product_25.png",
+    "category": "Accessories",
+    "width": 552,
+    "height": 482,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 10.9
+  },
+  {
+    "file": "accessories/product_26.png",
+    "category": "Accessories",
+    "width": 590,
+    "height": 350,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 34.4
+  },
+  {
+    "file": "accessories/product_27.png",
+    "category": "Accessories",
+    "width": 520,
+    "height": 382,
+    "dominantHue": 200,
+    "hueRange": 30,
+    "satPixelPct": 41.5
+  },
+  {
+    "file": "accessories/product_28.png",
+    "category": "Accessories",
+    "width": 564,
+    "height": 432,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 35.6
+  },
+  {
+    "file": "accessories/product_29.png",
+    "category": "Accessories",
+    "width": 440,
+    "height": 660,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 30.4
+  },
+  {
+    "file": "accessories/product_30.png",
+    "category": "Accessories",
+    "width": 450,
+    "height": 426,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 48.8
+  },
+  {
+    "file": "accessories/product_31.png",
+    "category": "Accessories",
+    "width": 416,
+    "height": 516,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 41.7
+  },
+  {
+    "file": "accessories/product_32.png",
+    "category": "Accessories",
+    "width": 542,
+    "height": 390,
+    "dominantHue": -1,
+    "hueRange": 0,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_1.png",
+    "category": "Baseball Spirit Pack",
+    "width": 532,
+    "height": 798,
+    "dominantHue": 170,
+    "hueRange": 30,
+    "satPixelPct": 0.5
+  },
+  {
+    "file": "baseball/product_2.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 1224,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 13.9
+  },
+  {
+    "file": "baseball/product_3.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 1224,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 35.8
+  },
+  {
+    "file": "baseball/product_4.png",
+    "category": "Baseball Spirit Pack",
+    "width": 674,
+    "height": 1012,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 38.5
+  },
+  {
+    "file": "baseball/product_5.png",
+    "category": "Baseball Spirit Pack",
+    "width": 674,
+    "height": 1012,
+    "dominantHue": 160,
+    "hueRange": 30,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_6.png",
+    "category": "Baseball Spirit Pack",
+    "width": 532,
+    "height": 798,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 10.4
+  },
+  {
+    "file": "baseball/product_7.png",
+    "category": "Baseball Spirit Pack",
+    "width": 532,
+    "height": 798,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 48.4
+  },
+  {
+    "file": "baseball/product_8.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 1224,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 33.3
+  },
+  {
+    "file": "baseball/product_9.png",
+    "category": "Baseball Spirit Pack",
+    "width": 562,
+    "height": 660,
+    "dominantHue": 60,
+    "hueRange": 30,
+    "satPixelPct": 0.5
+  },
+  {
+    "file": "baseball/product_10.png",
+    "category": "Baseball Spirit Pack",
+    "width": 674,
+    "height": 1012,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 41.5
+  },
+  {
+    "file": "baseball/product_11.png",
+    "category": "Baseball Spirit Pack",
+    "width": 674,
+    "height": 1012,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 15.5
+  },
+  {
+    "file": "baseball/product_12.png",
+    "category": "Baseball Spirit Pack",
+    "width": 674,
+    "height": 710,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 35.3
+  },
+  {
+    "file": "baseball/product_13.png",
+    "category": "Baseball Spirit Pack",
+    "width": 674,
+    "height": 1012,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 62.9
+  },
+  {
+    "file": "baseball/product_14.png",
+    "category": "Baseball Spirit Pack",
+    "width": 400,
+    "height": 602,
+    "dominantHue": -1,
+    "hueRange": 0,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_15.png",
+    "category": "Baseball Spirit Pack",
+    "width": 546,
+    "height": 818,
+    "dominantHue": 230,
+    "hueRange": 30,
+    "satPixelPct": 31.9
+  },
+  {
+    "file": "baseball/product_16.png",
+    "category": "Baseball Spirit Pack",
+    "width": 674,
+    "height": 1012,
+    "dominantHue": -1,
+    "hueRange": 0,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_17.png",
+    "category": "Baseball Spirit Pack",
+    "width": 674,
+    "height": 1010,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 2.5
+  },
+  {
+    "file": "baseball/product_19.png",
+    "category": "Baseball Spirit Pack",
+    "width": 674,
+    "height": 1012,
+    "dominantHue": 300,
+    "hueRange": 30,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_20.png",
+    "category": "Baseball Spirit Pack",
+    "width": 674,
+    "height": 1012,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 55.6
+  },
+  {
+    "file": "baseball/product_21.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 1028,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 20.0
+  },
+  {
+    "file": "baseball/product_22.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 1224,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 3.4
+  },
+  {
+    "file": "baseball/product_23.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 998,
+    "dominantHue": 160,
+    "hueRange": 45,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_24.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 1224,
+    "dominantHue": -1,
+    "hueRange": 0,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_25.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 1224,
+    "dominantHue": -1,
+    "hueRange": 0,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_26.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 1224,
+    "dominantHue": 240,
+    "hueRange": 30,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_27.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 1224,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 36.6
+  },
+  {
+    "file": "baseball/product_28.png",
+    "category": "Baseball Spirit Pack",
+    "width": 544,
+    "height": 510,
+    "dominantHue": -1,
+    "hueRange": 0,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_29.png",
+    "category": "Baseball Spirit Pack",
+    "width": 510,
+    "height": 378,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 41.3
+  },
+  {
+    "file": "baseball/product_30.png",
+    "category": "Baseball Spirit Pack",
+    "width": 520,
+    "height": 406,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 39.7
+  },
+  {
+    "file": "baseball/product_31.png",
+    "category": "Baseball Spirit Pack",
+    "width": 816,
+    "height": 896,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 20.0
+  },
+  {
+    "file": "baseball/product_32.png",
+    "category": "Baseball Spirit Pack",
+    "width": 354,
+    "height": 696,
+    "dominantHue": -1,
+    "hueRange": 0,
+    "satPixelPct": 0.0
+  },
+  {
+    "file": "baseball/product_33.png",
+    "category": "Baseball Spirit Pack",
+    "width": 532,
+    "height": 798,
+    "dominantHue": 210,
+    "hueRange": 30,
+    "satPixelPct": 5.0
+  },
+  {
+    "file": "baseball/product_34.png",
+    "category": "Baseball Spirit Pack",
+    "width": 478,
+    "height": 1010,
+    "dominantHue": 220,
+    "hueRange": 30,
+    "satPixelPct": 16.3
+  }
+]

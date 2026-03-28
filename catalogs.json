@@ -1,0 +1,18 @@
+[
+  {
+    "file": "accessories_catalog.png",
+    "label": "Accessories",
+    "width": 2160,
+    "height": 1620,
+    "dominantHue": 215,
+    "hueRange": 35
+  },
+  {
+    "file": "baseball_catalog.png",
+    "label": "Baseball Spirit Pack",
+    "width": 2376,
+    "height": 1836,
+    "dominantHue": 215,
+    "hueRange": 35
+  }
+]
